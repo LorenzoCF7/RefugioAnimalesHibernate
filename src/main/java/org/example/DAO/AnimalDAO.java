@@ -1,6 +1,8 @@
 package org.example.DAO;
 
 
+import org.example.entities.Animal;
+
 import java.util.List;
 
 /**
@@ -8,26 +10,26 @@ import java.util.List;
  *
  * Create / Read / Update / Delete
  */
-public interface persona {
+public interface AnimalDAO {
 
 
     /**
      *
      * @return todos los empleados
      */
-    List<persona> findAll();
+    List<Animal> findAll();
 
     //@return devuelve un empleado por un id concreto
-     persona findById(Integer id);
+     Animal findById(Integer id);
 
      //@return devuelve más de un empleado por nombre
-    List<persona> findByNombre(String nombre);
+    List<Animal> findByNombre(String nombre);
 
     // Inserta un nuevo registro
-    persona create(persona persona);
+    Animal create(Animal animal);
 
     // Actualizar
-    persona  update (persona persona);
+    Animal update (Animal animal);
 
     /**
      *

@@ -6,14 +6,16 @@
 <hibernate-configuration>
     <session-factory>
         <property name="connection.driver_class">com.mysql.jdbc.Driver</property>
-        <property name="connection.url">jdbc:mysql://localhost:3306/empresa</property>
+        <property name="connection.url">jdbc:mysql://localhost:3306/refugio</property>
         <property name="connection.username">root</property>
         <property name="dialect">org.hibernate.dialect.MySQLDialect</property>
 
         <property name="show_sql">true</property>
-        <property name="hbm2ddl.auto">create</property>
+        <property name="hbm2ddl.auto">update</property>
 
         <!-- Entitites -->
-        <mapping class="org.example.entities.persona"/>
+        <mapping class="org.example.entities.Animal"/>
+        <mapping class="org.example.entities.Dueno"/>
+        <mapping class="org.example.entities.Clasificacion"/>
     </session-factory>
 </hibernate-configuration>

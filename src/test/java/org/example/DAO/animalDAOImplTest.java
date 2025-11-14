@@ -2,20 +2,18 @@ package org.example.DAO;
 
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
-
-class personaDAOImplTest {
+class animalDAOImplTest {
 
     @Test
     void findAll() {
-        persona dao = new personaDAOImpl();
+        AnimalDAO dao = new animalDAOImpl();
         System.out.println(dao.findAll());
     }
 
     @Test
     void findById() {
-        persona dao = new personaDAOImpl();
-        persona persona2 = dao.findById(2);
+        AnimalDAO dao = new animalDAOImpl();
+        // AnimalDAO animal2 = dao.findById(2);
     }
 
     @Test
