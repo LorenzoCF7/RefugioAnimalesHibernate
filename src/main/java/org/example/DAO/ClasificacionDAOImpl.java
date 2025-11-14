@@ -23,12 +23,4 @@ public class ClasificacionDAOImpl {
         return clasificacion;
     }
 
-    public Clasificacion darClasificacion(Clasificacion clasificacion, Animal animal) {
-        Session session = HibernateUtil.getSessionFactory().openSession();
-        Transaction tx = session.beginTransaction();
-        clasificacion.getAnimal().add(animal);
-        tx.commit();
-        session.close();
-        return clasificacion;
-    }
 }
